@@ -1,5 +1,9 @@
 # vyline-theme
 
+> [!IMPORTANT]
+> このリポジトリはアーカイブされました。開発は [nezumi0627/vyline](https://github.com/nezumi0627/vyline) の `packages/themes` に移行しました。
+
+
 Vyline のテーマ（VyTheme）プリセット集です。
 
 `@vyline/themes` パッケージとして `THEME_PRESETS` と `VyTheme` 型を提供し、Vyline 本体はこれを読み込むだけ。テーマの追加・変更はこのリポジトリで行います。
